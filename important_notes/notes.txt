@@ -1,0 +1,118 @@
+========================================
+         GIT & GITHUB NOTES
+            By Ayush
+========================================
+
+Why Git?
+---------
+Git helps to:
+- Track code changes
+- Save project history
+- Work on projects safely
+- Upload code to GitHub
+
+
+1. Check Git Installation
+--------------------------
+git --version
+
+
+2. Create Git Repository
+-------------------------
+git init
+
+This command initializes an empty git repository.
+
+
+3. Add Files
+-------------
+Add all files:
+git add .
+
+Add specific file:
+git add filename.java
+
+Add specific folder:
+git add DSA/
+
+
+4. Commit Changes
+------------------
+git commit -m "message"
+
+Example:
+git commit -m "Added array questions"
+
+
+5. Connect Local Project to GitHub
+-----------------------------------
+git remote add origin REPOSITORY_LINK
+
+Check connected repository:
+git remote -v
+
+
+6. Push Code to GitHub
+-----------------------
+First Push:
+git push -u origin main
+
+Normal Push:
+git push
+
+
+7. Pull Latest Changes
+-----------------------
+git pull origin main
+
+
+========================================
+             DSA NOTES
+========================================
+
+What is DSA?
+-------------
+DSA stands for:
+- Data Structures
+- Algorithms
+
+DSA helps improve:
+- Problem solving
+- Logic building
+- Coding efficiency
+
+
+Important Things in Algorithms
+-------------------------------
+1. Correctness
+   -> Output should be correct.
+
+2. Efficiency
+   -> Solution should be optimized.
+
+
+Big O Notation
+---------------
+Big O measures:
+- Time Complexity
+- Space Complexity
+
+Common Complexities:
+---------------------
+
+O(1)       -> Constant Time
+O(log n)   -> Logarithmic Time
+O(n)       -> Linear Time
+O(n log n) -> Efficient Sorting
+O(n²)      -> Nested Loops
+O(2^n)     -> Recursive/Brute Force
+
+
+Personal Note
+--------------
+Daily consistency in DSA is more important
+than solving difficult problems occasionally.
+
+========================================
+           KEEP PRACTICING 🚀
+========================================
